@@ -5,12 +5,15 @@
 \title{Get Person Data}
 \usage{
 get_person_data(
+  limit = 1,
   url = "https://core01.respndmi.app:7473",
   user = "mp_read_user",
   password = "REMOVED_SECRET"
 )
 }
 \arguments{
+\item{limit}{Maximum number of cases to fetch}
+
 \item{url}{URL for neo4j server}
 
 \item{user}{URL Username for neo4j server}
@@ -18,7 +21,7 @@ get_person_data(
 \item{password}{URL Passwortd for neo4j server}
 }
 \value{
-data.frame Person Level Data
+data.frame Person-level data
 }
 \description{
 Get Person Data
