@@ -8,7 +8,7 @@ get_place_data(
   limit = 1,
   url = "https://core01.respndmi.app:7473",
   user = "mp_read_user",
-  password = "REMOVED_SECRET"
+  password = ""
 )
 }
 \arguments{
